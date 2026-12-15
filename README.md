@@ -32,7 +32,7 @@ Science, Technology, Engineering, and Mathematics (STEM) · Graduated June 2023
 
 ## 💻 Selected academic projects
 
-### [MOBASIA](https://github.com/Genesis0826/mobasia) · Frontend development
+### [MOBASIA](https://github.com/Genesis0826/mobasia) · Frontend development · [Source code](https://github.com/Genesis0826/mobasia/tree/main/src)
 
 A smartphone storefront built with React and Vite. Shoppers can compare models, choose storage capacity, and select which items to check out. React Context keeps quantities and selections in sync across the cart and order review pages.
 
@@ -76,4 +76,4 @@ The diagrams answered different questions. The process diagram showed what staff
 
 ---
 
-These projects were team efforts. The linked pages describe each system, and the sections above focus on my contributions. The showcases exclude team source code and private datasets.
+These projects were team efforts. The linked pages describe each system, and the sections above focus on my contributions. MOBASIA includes a public demo version of the frontend. Private datasets are excluded.
