@@ -1,10 +1,12 @@
-# Hi, I’m Genesis 👋
+# Hi, I’m Kerr Lawrence T. Atabelo 
 
 **Backend development · Business analytics · Systems analysis**
 
-I’m a fourth-year Information Systems student at the **University of Santo Tomas**, majoring in **Business Analytics**. I like working on questions that connect software and data. How does a new employee get access to an HR system? What happens when two passenger records refer to the same person?
+I’m a fourth-year BS Information Systems student majoring in Business Analytics at the University of Santo Tomas, with interests in backend development, data analytics, and systems analysis.
 
-I’ve explored those questions from different angles, from discussing workflows with a dental clinic to building backend features and cleaning airline data. I’m especially interested in data analyst roles where I can use SQL and my understanding of the applications that produce the data.
+My academic experience includes API development, database management, data preparation, ETL workflows, and business requirements analysis. I primarily work on backend development, with additional experience in frontend integration and database design through collaborative software projects.
+
+I’m interested in pursuing opportunities in data analytics and systems development, where I can apply both my technical skills and understanding of business processes.
 
 ## 🎓 Education & credentials
 
