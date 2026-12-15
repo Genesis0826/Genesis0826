@@ -1,25 +1,69 @@
-# Hi, I’m Genesis
+# Hi, I’m Genesis 👋
 
-I’m a backend developer who likes tracing a feature from the database to the screen. On team projects, I’ve worked on APIs and fixed gaps along the way, from missing warehouse attributes to missing buttons in the interface.
+**Backend development · Business analytics · Systems analysis**
 
-## Education
+I’m a fourth-year Information Systems student at the **University of Santo Tomas**, majoring in **Business Analytics**. I like working on questions that connect software and data. How does a new employee get access to an HR system? What happens when two passenger records refer to the same person?
+
+I’ve explored those questions from different angles, from discussing workflows with a dental clinic to building backend features and cleaning airline data. I’m especially interested in data analyst roles where I can use SQL and my understanding of the applications that produce the data.
+
+## 🎓 Education & credentials
 
 **University of Santo Tomas** · College of Information and Computing Sciences  
-Fourth-year BS Information Systems student majoring in Business Analytics
+BS Information Systems, major in Business Analytics · Expected June 2027  
+Dean’s List · Second year, second semester and third year, first semester
 
-My coursework connects backend development with analytics. I’ve cleaned flight data for a warehouse and built KNIME workflows to analyze retail data.
+**Google Data Analytics Professional Certificate** · Google via Coursera · July 2026
 
-## Skills
+**Notre Dame of Greater Manila** · Senior High School  
+Science, Technology, Engineering, and Mathematics (STEM) · Graduated June 2023
 
-| Area | Tools and experience |
-| --- | --- |
-| Backend | TypeScript, Node.js, NestJS, REST APIs |
-| Databases and data processing | SQL, Python, data cleaning, ETL, dimensional modeling |
-| Frontend | React, Next.js, API integration, UI fixes |
-| Collaboration | Git, GitHub, debugging across frontend and backend |
+## 🛠️ Skills in practice
 
-## Academic projects
+| Area | Tools and methods | How I’ve applied them |
+| --- | --- | --- |
+| Backend development | TypeScript, Node.js, NestJS, REST APIs | Built login and employee onboarding features |
+| Data preparation | Python, pandas, CSV, ETL | Standardized fields and separated duplicate records for review |
+| Analytics | SQL, MySQL, BigQuery, KNIME, Tableau | Joined datasets and compared retail sales by category and branch |
+| Application integration | React, Next.js, Supabase | Updated interface components and database fields to support backend workflows |
+| Systems analysis | Requirements gathering, process mapping, data modeling | Documented clinic workflows and relationships between records |
+| Collaboration | Git, GitHub, technical documentation | Tracked code changes and clarified requirements with teammates |
 
-- **[Human Resource Information System (HRIS)](https://github.com/Genesis0826/blues-clues-hris)** — I worked primarily on the backend and helped resolve frontend and database issues during integration.
-- **[Airline data warehouse](https://github.com/Genesis0826/airline-data-warehouse)** — A Python data pipeline that cleans airline, airport, flight, and passenger records and organizes them into fact and dimension tables.
-- **[Dental patient record system](https://github.com/Genesis0826/dental-patient-record-system)** — A team project for managing patient registration, clinical records, and clinic queues.
+## 💻 Selected academic projects
+
+### [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris) · Backend developer
+
+Our team built a human resource information system for recruitment, employee records, and day-to-day HR operations. My work focused on how employees join, access, and leave the organization.
+
+- Implemented assigned **login, onboarding, and offboarding** features in NestJS and TypeScript.
+- Updated selected Next.js components and Supabase database fields when a feature needed changes beyond the API.
+- Traced integration issues across the application. In one case, the backend supported an action, but users had no button to trigger it. I added the missing control.
+
+**Tools I used** · TypeScript, NestJS, Next.js, Supabase
+
+### [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse) · Data cleaning contributor
+
+Our team combined airline, airport, flight, and passenger data in a dimensional warehouse. I worked on **passenger data preparation** before loading records into Supabase.
+
+- Used AI-assisted Python and pandas scripts to standardize names and loyalty status, normalize email formatting, and handle missing values.
+- Checked for duplicate passenger records and separated duplicates and corrupted rows into quarantine CSV files.
+- Prepared the cleaned records for loading while keeping questionable rows available for review.
+
+Keeping two outputs meant the team could investigate rejected records without mixing them back into the cleaned dataset.
+
+**Tools I used** · Python, pandas, CSV, Supabase
+
+### [Smiles Dental Hub](https://github.com/Genesis0826/dental-patient-record-system) · Systems analyst
+
+For our Software Engineering II project, I helped the team understand how a dental clinic registers patients, maintains records, and manages staff access.
+
+- Participated in client discussions about registration, record keeping, and staff permissions.
+- Helped translate clinic requirements into system functions and user workflows.
+- Contributed to **process diagrams and entity–relationship diagrams** and clarified requirements as the design evolved.
+
+The diagrams answered different questions. The process diagram showed what staff needed to do during a visit. The data model showed which records the system needed to connect.
+
+**Methods I used** · Client discussions, requirements analysis, process mapping, data modeling
+
+---
+
+These projects were team efforts. The linked pages describe each system, and the sections above focus on my contributions. The showcases exclude team source code and private datasets.
