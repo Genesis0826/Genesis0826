@@ -32,6 +32,12 @@ Science, Technology, Engineering, and Mathematics (STEM) · Graduated June 2023
 
 ## 💻 Selected academic projects
 
+### [MOBASIA](https://github.com/Genesis0826/mobasia) · Frontend development
+
+A smartphone storefront built with React and Vite. Shoppers can compare models, choose storage capacity, and select which items to check out. React Context keeps quantities and selections in sync across the cart and order review pages.
+
+**Project tools** · JavaScript, React, React Router, React Bootstrap, CSS, Vite
+
 ### [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris) · Backend developer
 
 Our team built a human resource information system for recruitment, employee records, and day-to-day HR operations. My work focused on how employees join, access, and leave the organization.
