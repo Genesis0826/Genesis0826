@@ -64,6 +64,8 @@ The diagrams answered different questions. The process diagram showed what staff
 
 **Methods I used** · Client discussions, requirements analysis, process mapping, data modeling
 
+[View the original team repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
+
 ---
 
 These projects were team efforts. The linked pages describe each system, and the sections above focus on my contributions. The showcases exclude team source code and private datasets.
