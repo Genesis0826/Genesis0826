@@ -6,74 +6,76 @@ I’m a fourth-year BS Information Systems student majoring in Business Analytic
 
 My academic experience includes API development, database management, data preparation, ETL workflows, and business requirements analysis. I primarily work on backend development, with additional experience in frontend integration and database design through collaborative software projects.
 
-I’m interested in pursuing opportunities in data analytics and systems development, where I can apply both my technical skills and understanding of business processes.
+I’m seeking an internship in **data analytics or systems development**.
 
-## 🎓 Education & credentials
+## 🎓 Education
 
 **University of Santo Tomas** · College of Information and Computing Sciences  
 BS Information Systems, major in Business Analytics · Expected June 2027  
 Dean’s List · Second year, second semester and third year, first semester
 
-**Google Data Analytics Professional Certificate** · Google via Coursera · July 2026
-
 **Notre Dame of Greater Manila** · Senior High School  
 Science, Technology, Engineering, and Mathematics (STEM) · Graduated June 2023
 
+## Certifications & training
+
+| Credential | Provider | Completed |
+| --- | --- | --- |
+| Google Data Analytics Professional Certificate | Google via Coursera | July 2026 |
+| Lean Six Sigma White Belt | Council for Six Sigma Certification (CSSC) | March 2026 |
+| IT for Business Success | HP LIFE | February 2025 |
+
 ## 🛠️ Skills in practice
 
-| Area | Tools and methods | How I’ve applied them |
+| Area | Tools and methods | Application |
 | --- | --- | --- |
-| Backend development | TypeScript, Node.js, NestJS, REST APIs | Built login and employee onboarding features |
-| Data preparation | Python, pandas, CSV, ETL | Standardized fields and separated duplicate records for review |
-| Analytics | SQL, MySQL, BigQuery, KNIME, Tableau | Joined datasets and compared retail sales by category and branch |
-| Application integration | React, Next.js, Supabase | Updated interface components and database fields to support backend workflows |
-| Systems analysis | Requirements gathering, process mapping, data modeling | Documented clinic workflows and relationships between records |
-| Collaboration | Git, GitHub, technical documentation | Tracked code changes and clarified requirements with teammates |
+| Business analysis | Requirements gathering, research, process mapping, entity–relationship diagrams | Translated clinic workflows into system requirements |
+| Analytics | SQL, MySQL, BigQuery, KNIME, Tableau | Joined datasets and compared retail sales by branch and category |
+| Data preparation | Python, pandas, CSV, ETL | Cleaned passenger records and isolated duplicates for review |
+| Backend development | TypeScript, Node.js, NestJS, REST APIs, Supabase | Connected employee workflows to API operations and database changes |
+| Frontend development | JavaScript, React, Next.js, CSS, React Bootstrap, React Router | Built shopping interfaces and integrated HR features |
+| Collaboration | Git, GitHub, Microsoft Office, Google Workspace, Canva | Documented requirements, tracked changes, and presented team progress |
+
+**Languages** · English and Filipino
 
 ## 💻 Selected academic projects
 
-### [MOBASIA](https://github.com/Genesis0826/mobasia) · Frontend development · [Source code](https://github.com/Genesis0826/mobasia/tree/main/src)
+### [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)
 
-A smartphone storefront built with React and Vite. Shoppers can compare models, choose storage capacity, and select which items to check out. React Context keeps quantities and selections in sync across the cart and order review pages.
+**Full-stack developer, backend focus** · January–May 2026
 
-**Project tools** · JavaScript, React, React Router, React Bootstrap, CSS, Vite
+I worked on login, onboarding, and offboarding in our team’s human resources information system.
 
-### [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris) · Backend developer
+- Implemented backend functionality in TypeScript and NestJS and connected it to the employee-facing screens.
+- Updated Next.js components and Supabase database fields for my assigned features.
+- Fixed integration issues, including a missing button that prevented users from triggering an existing backend action.
 
-Our team built a human resource information system for recruitment, employee records, and day-to-day HR operations. My work focused on how employees join, access, and leave the organization.
+### [Smiles Dental Hub](https://github.com/Genesis0826/dental-patient-record-system)
 
-- Implemented assigned **login, onboarding, and offboarding** features in NestJS and TypeScript.
-- Updated selected Next.js components and Supabase database fields when a feature needed changes beyond the API.
-- Traced integration issues across the application. In one case, the backend supported an action, but users had no button to trigger it. I added the missing control.
+**Systems analyst** · September 2025–May 2026
 
-**Tools I used** · TypeScript, NestJS, Next.js, Supabase
+For our Software Engineering II project, I helped translate a dental clinic’s registration, record keeping, and staff access requirements into system functions.
 
-### [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse) · Data cleaning contributor · [ETL source](https://github.com/Genesis0826/airline-data-warehouse/blob/main/server.py)
+- Participated in client discussions and mapped the steps staff take to register patients and retrieve records.
+- Contributed to process and entity–relationship diagrams, clarified requirements, and shared progress updates with the team.
 
-Our team combined airline, airport, flight, and passenger data in a dimensional warehouse. I worked on **passenger data preparation** before loading records into Supabase.
+[Original team repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
 
-- Used AI-assisted Python and pandas scripts to standardize names and loyalty status, normalize email formatting, and handle missing values.
-- Checked for duplicate passenger records and separated duplicates and corrupted rows into quarantine CSV files.
-- Prepared the cleaned records for loading while keeping questionable rows available for review.
+### [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse)
 
-Keeping two outputs meant the team could investigate rejected records without mixing them back into the cleaned dataset.
+**Data cleaning contributor** · December 2025
 
-**Tools I used** · Python, pandas, CSV, Supabase
+I prepared passenger records for our team’s Supabase warehouse using AI-assisted Python and pandas scripts.
 
-### [Smiles Dental Hub](https://github.com/Genesis0826/dental-patient-record-system) · Systems analyst
+- Standardized names and loyalty status, normalized email addresses, and handled missing values.
+- Separated duplicate or corrupted records into quarantine CSVs so the team could review them independently of the cleaned data.
 
-For our Software Engineering II project, I helped the team understand how a dental clinic registers patients, maintains records, and manages staff access.
+[Passenger cleaning script](https://github.com/Genesis0826/airline-data-warehouse/blob/main/Passenger/passenger_clean_backup.py) · [ETL source](https://github.com/Genesis0826/airline-data-warehouse/blob/main/server.py)
 
-- Participated in client discussions about registration, record keeping, and staff permissions.
-- Helped translate clinic requirements into system functions and user workflows.
-- Contributed to **process diagrams and entity–relationship diagrams** and clarified requirements as the design evolved.
+### [MOBASIA](https://github.com/Genesis0826/mobasia)
 
-The diagrams answered different questions. The process diagram showed what staff needed to do during a visit. The data model showed which records the system needed to connect.
+**Frontend developer** · April–May 2025
 
-**Methods I used** · Client discussions, requirements analysis, process mapping, data modeling
+I collaborated on a smartphone storefront prototype using React, JavaScript, CSS, React Bootstrap, and React Router. I worked on catalog browsing, product details, the shopping cart, and simulated checkout. The cart lets shoppers select individual items for checkout while keeping the remaining items in their cart.
 
-[View the original team repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
-
----
-
-These projects were team efforts. The linked pages describe each system, and the sections above focus on my contributions. MOBASIA and the Airline Data Warehouse include public source code. Private datasets are excluded.
+[Source code](https://github.com/Genesis0826/mobasia/tree/main/src)
