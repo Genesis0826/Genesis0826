@@ -20,6 +20,6 @@ My coursework connects backend development with analytics. I’ve cleaned flight
 
 ## Academic projects
 
-- **Human Resource Information System (HRIS)** — I worked primarily on the backend and helped resolve frontend and database issues during integration.
-- **Airline data warehouse** — A Python data pipeline that cleans airline, airport, flight, and passenger records and organizes them into fact and dimension tables.
-- **Dental patient record system** — A team project for managing patient registration, clinical records, and clinic queues.
+- **[Human Resource Information System (HRIS)](https://github.com/Genesis0826/blues-clues-hris)** — I worked primarily on the backend and helped resolve frontend and database issues during integration.
+- **[Airline data warehouse](https://github.com/Genesis0826/airline-data-warehouse)** — A Python data pipeline that cleans airline, airport, flight, and passenger records and organizes them into fact and dimension tables.
+- **[Dental patient record system](https://github.com/Genesis0826/dental-patient-record-system)** — A team project for managing patient registration, clinical records, and clinic queues.
