@@ -38,7 +38,7 @@ Science, Technology, Engineering, and Mathematics (STEM) · Graduated June 2023
 
 **Languages** · English and Filipino
 
-## 💻 Selected academic projects
+## 🎓 Academic Projects
 
 ### [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)
 
