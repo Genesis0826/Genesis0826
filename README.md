@@ -48,7 +48,7 @@ Our team built a human resource information system for recruitment, employee rec
 
 **Tools I used** · TypeScript, NestJS, Next.js, Supabase
 
-### [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse) · Data cleaning contributor
+### [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse) · Data cleaning contributor · [ETL source](https://github.com/Genesis0826/airline-data-warehouse/blob/main/server.py)
 
 Our team combined airline, airport, flight, and passenger data in a dimensional warehouse. I worked on **passenger data preparation** before loading records into Supabase.
 
@@ -76,4 +76,4 @@ The diagrams answered different questions. The process diagram showed what staff
 
 ---
 
-These projects were team efforts. The linked pages describe each system, and the sections above focus on my contributions. MOBASIA includes a public demo version of the frontend. Private datasets are excluded.
+These projects were team efforts. The linked pages describe each system, and the sections above focus on my contributions. MOBASIA and the Airline Data Warehouse include public source code. Private datasets are excluded.
