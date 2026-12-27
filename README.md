@@ -56,40 +56,48 @@ I built the authenticated multiplayer lobby and player readiness system, impleme
 
 ### [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)
 
-**Full-stack developer, backend focus** · January–May 2026
+**Full-Stack Developer, Backend Focus** · January–May 2026
 
-I worked on login, onboarding, and offboarding in our team’s human resources information system.
+Our team built an HR system for recruitment, onboarding, employee records, and timekeeping.
 
-- Implemented backend functionality in TypeScript and NestJS and connected it to the employee-facing screens.
-- Updated Next.js components and Supabase database fields for my assigned features.
-- Fixed integration issues, including a missing button that prevented users from triggering an existing backend action.
+I worked on login, onboarding, and offboarding. I connected NestJS services to Next.js screens and updated Supabase fields. During integration, I fixed a missing button that kept employees from using an existing backend action.
+
+[<img src="https://raw.githubusercontent.com/Genesis0826/blues-clues-hris/main/screenshots/hris.jpg" alt="Staff portal sign-in" width="620">](https://github.com/Genesis0826/blues-clues-hris#staff-portal-sign-in)
+
+[Explore the team project](https://github.com/Genesis0826/blues-clues-hris)
 
 ### [Smiles Dental Hub](https://github.com/Genesis0826/dental-patient-record-system)
 
-**Systems analyst** · September 2025–May 2026
+**Systems Analyst** · September 2025–May 2026
 
-For our Software Engineering II project, I helped translate a dental clinic’s registration, record keeping, and staff access requirements into system functions.
+Our Software Engineering II team designed a clinic system that connects patient registration, queue management, and clinical records.
 
-- Participated in client discussions and mapped the steps staff take to register patients and retrieve records.
-- Contributed to process and entity–relationship diagrams, clarified requirements, and shared progress updates with the team.
+I joined client discussions and mapped how staff register patients and retrieve records. I helped clarify staff access requirements and contributed to process and entity–relationship diagrams.
 
-[Original team repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
+[<img src="https://raw.githubusercontent.com/Genesis0826/dental-patient-record-system/main/screenshots/dental.jpg" alt="Patient registration form" width="620">](https://github.com/Genesis0826/dental-patient-record-system#patient-registration-form)
+
+[Explore the team project](https://github.com/Genesis0826/dental-patient-record-system) · [Original team repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
 
 ### [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse)
 
-**Data cleaning contributor** · December 2025
+**Data Cleaning Contributor** · December 2025
 
-I prepared passenger records for our team’s Supabase warehouse using AI-assisted Python and pandas scripts.
+Our team brought airline, airport, flight, and passenger records together in a Supabase data warehouse.
 
-- Standardized names and loyalty status, normalized email addresses, and handled missing values.
-- Separated duplicate or corrupted records into quarantine CSVs so the team could review them independently of the cleaned data.
+I used AI-assisted Python and pandas scripts to standardize passenger names and loyalty tiers, normalize email addresses, and handle missing values. I separated duplicate or corrupted rows into CSVs for review before loading the clean data.
 
-[Passenger cleaning script](https://github.com/Genesis0826/airline-data-warehouse/blob/main/Passenger/passenger_clean_backup.py) · [ETL source](https://github.com/Genesis0826/airline-data-warehouse/blob/main/server.py)
+[<img src="https://raw.githubusercontent.com/Genesis0826/airline-data-warehouse/main/screenshots/air.jpg" alt="Passenger CSV import" width="620">](https://github.com/Genesis0826/airline-data-warehouse#passenger-csv-import)
+
+[Explore the team project](https://github.com/Genesis0826/airline-data-warehouse) · [Passenger cleaning script](https://github.com/Genesis0826/airline-data-warehouse/blob/main/Passenger/passenger_clean_backup.py) · [ETL source](https://github.com/Genesis0826/airline-data-warehouse/blob/main/server.py)
 
 ### [MOBASIA](https://github.com/Genesis0826/mobasia)
 
-**Frontend developer** · April–May 2025
+**Frontend Developer** · April–May 2025
 
-I collaborated on a smartphone storefront prototype using React, JavaScript, CSS, React Bootstrap, and React Router. I worked on catalog browsing, product details, the shopping cart, and simulated checkout. The cart lets shoppers select individual items for checkout while keeping the remaining items in their cart.
+Our team built a smartphone storefront prototype with React, JavaScript, React Bootstrap, and React Router.
 
-[Source code](https://github.com/Genesis0826/mobasia/tree/main/src)
+I worked on catalog browsing, product details, the cart, and simulated checkout. Shoppers can select individual items for checkout and leave the rest in their cart.
+
+[<img src="https://raw.githubusercontent.com/Genesis0826/mobasia/main/screenshots/mobasia.jpg" alt="iPhone catalog" width="620">](https://github.com/Genesis0826/mobasia#iphone-catalog)
+
+[Explore the team project](https://github.com/Genesis0826/mobasia) · [Source code](https://github.com/Genesis0826/mobasia/tree/main/src)
