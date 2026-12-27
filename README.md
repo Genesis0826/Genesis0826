@@ -41,12 +41,6 @@ Our team built a decision support system for pharmaceutical sales and inventory 
 
 Next.js · TypeScript · Dashboard design
 
-*Dashboard previews use synthetic figures and a fictional product.*
-
-| Manager dashboard | Product filters and monthly sales |
-| --- | --- |
-| [![Executive overview with monthly sales and gross profit](screenshots/medshield/overview.png)](screenshots/medshield/overview.png) | [![Monthly units sold for a demo product](screenshots/medshield/trend.png)](screenshots/medshield/trend.png) |
-
 [MedShield repository](https://github.com/Genesis0826/Medshield) · Private · Access is limited to authorized collaborators.
 
 ---
@@ -96,8 +90,6 @@ Our Software Engineering II team designed a clinic system that connects patient 
 I joined client discussions and mapped how staff register patients and retrieve records. I helped clarify staff access requirements and contributed to process and entity–relationship diagrams.
 
 Requirements analysis · Process mapping · Data modeling
-
-[<img src="https://raw.githubusercontent.com/Genesis0826/dental-patient-record-system/main/screenshots/dental.jpg" alt="Patient registration form" width="620">](https://github.com/Genesis0826/dental-patient-record-system#patient-registration-form)
 
 [Explore the team project](https://github.com/Genesis0826/dental-patient-record-system) · [Original team repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
 
