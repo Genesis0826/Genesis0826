@@ -42,10 +42,15 @@ Science, Technology, Engineering, and Mathematics (STEM) · Graduated June 2023
 
 ### [Mariomon (Boo Bash Arena)](https://github.com/Genesis0826/mariomon-source)
 
-In this 3v3 arcade game, both players choose their moves at the same time. A live dashboard tracks the match as each turn resolves.
+**Full-stack developer** · October 2026
 
-- A logistic regression model estimates each team's chance of winning.
-- Monte Carlo simulations compare possible team lineups and recommend draft picks.
+I built the multiplayer lobby, randomized five-level runs, and redesigned the event dashboard for our 3v3 arcade game. I also added Supabase attendance tracking and CSV exports for organizers.
+
+| [Gameplay](https://raw.githubusercontent.com/Genesis0826/mariomon-source/e6b8afac8e02cc33a673cf322bbac585bb6fafc2/docs/evidence/2026-10-24-seeded-world-2.png) | [Event dashboard](https://raw.githubusercontent.com/Genesis0826/mariomon-source/e6b8afac8e02cc33a673cf322bbac585bb6fafc2/docs/evidence/2026-10-26-dashboard-overview.jpg) |
+| --- | --- |
+| ![Block Hunt gameplay](https://raw.githubusercontent.com/Genesis0826/mariomon-source/e6b8afac8e02cc33a673cf322bbac585bb6fafc2/docs/evidence/2026-10-24-seeded-world-2.png) | ![Event dashboard](https://raw.githubusercontent.com/Genesis0826/mariomon-source/e6b8afac8e02cc33a673cf322bbac585bb6fafc2/docs/evidence/2026-10-26-dashboard-overview.jpg) |
+
+[Explore my implementation](https://github.com/Genesis0826/mariomon-source/tree/dashboardfix)
 
 ### [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)
 
