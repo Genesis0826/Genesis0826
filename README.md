@@ -46,7 +46,15 @@ Science, Technology, Engineering, and Mathematics (STEM) · Graduated June 2023
 
 Our team built a decision support system for pharmaceutical sales and inventory planning. I redesigned the manager dashboard, added product filters and monthly sales trends, and improved how charts show seasonal patterns. I also worked on tools that let managers see how changing assumptions affects order quantities and reorder points.
 
+*Dashboard previews use synthetic figures and a fictional product.*
+
+| Manager dashboard | Product filters and monthly sales |
+| --- | --- |
+| [![Executive overview with monthly sales and gross profit](screenshots/medshield/overview.png)](screenshots/medshield/overview.png) | [![Monthly units sold for a demo product](screenshots/medshield/trend.png)](screenshots/medshield/trend.png) |
+
 [MedShield repository](https://github.com/Genesis0826/Medshield) · Private · Access is limited to authorized collaborators.
+
+---
 
 ### [Mariomon (Boo Bash Arena)](https://github.com/Genesis0826/mariomon)
 
@@ -62,6 +70,8 @@ I built the authenticated multiplayer lobby and player readiness system, impleme
 
 [Explore the team project](https://github.com/Genesis0826/mariomon)
 
+---
+
 ### [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)
 
 **Full-Stack Developer, Backend Focus** · January–May 2026
@@ -73,6 +83,8 @@ I worked on login, onboarding, and offboarding. I connected NestJS services to N
 [<img src="https://raw.githubusercontent.com/Genesis0826/blues-clues-hris/main/screenshots/hris.jpg" alt="Staff portal sign-in" width="620">](https://github.com/Genesis0826/blues-clues-hris#staff-portal-sign-in)
 
 [Explore the team project](https://github.com/Genesis0826/blues-clues-hris)
+
+---
 
 ### [Smiles Dental Hub](https://github.com/Genesis0826/dental-patient-record-system)
 
@@ -86,6 +98,8 @@ I joined client discussions and mapped how staff register patients and retrieve 
 
 [Explore the team project](https://github.com/Genesis0826/dental-patient-record-system) · [Original team repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
 
+---
+
 ### [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse)
 
 **Data Cleaning Contributor** · December 2025
@@ -97,6 +111,8 @@ I used AI-assisted Python and pandas scripts to standardize passenger names and 
 [<img src="https://raw.githubusercontent.com/Genesis0826/airline-data-warehouse/main/screenshots/air.jpg" alt="Passenger CSV import" width="620">](https://github.com/Genesis0826/airline-data-warehouse#passenger-csv-import)
 
 [Explore the team project](https://github.com/Genesis0826/airline-data-warehouse) · [Passenger cleaning script](https://github.com/Genesis0826/airline-data-warehouse/blob/main/Passenger/passenger_clean_backup.py) · [ETL source](https://github.com/Genesis0826/airline-data-warehouse/blob/main/server.py)
+
+---
 
 ### [MOBASIA](https://github.com/Genesis0826/mobasia)
 
