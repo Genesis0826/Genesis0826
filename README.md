@@ -63,9 +63,11 @@ A 3v3 arcade game where players collect coins, draft teams, and compete in turn-
 
 ### Interface Previews
 
-| Airline Data Warehouse | Blues Clues HRIS | MOBASIA |
-| :---: | :---: | :---: |
-| [<img src="https://raw.githubusercontent.com/Genesis0826/airline-data-warehouse/main/screenshots/air.jpg" alt="Passenger CSV import" width="245">](https://github.com/Genesis0826/airline-data-warehouse#passenger-csv-import) | [<img src="https://raw.githubusercontent.com/Genesis0826/blues-clues-hris/main/screenshots/hris.jpg" alt="Staff portal sign-in" width="245">](https://github.com/Genesis0826/blues-clues-hris#staff-portal-sign-in) | [<img src="https://raw.githubusercontent.com/Genesis0826/mobasia/main/screenshots/mobasia.jpg" alt="iPhone catalog" width="245">](https://github.com/Genesis0826/mobasia#iphone-catalog) |
+| Airline Data Warehouse | Blues Clues HRIS |
+| :---: | :---: |
+| [<img src="https://raw.githubusercontent.com/Genesis0826/airline-data-warehouse/main/screenshots/air.jpg" alt="Passenger CSV import" width="380">](https://github.com/Genesis0826/airline-data-warehouse#passenger-csv-import) | [<img src="https://raw.githubusercontent.com/Genesis0826/blues-clues-hris/main/screenshots/hris.jpg" alt="Staff portal sign-in" width="380">](https://github.com/Genesis0826/blues-clues-hris#staff-portal-sign-in) |
+| **Smiles Dental Hub** | **MOBASIA** |
+| [<img src="https://raw.githubusercontent.com/Genesis0826/dental-patient-record-system/main/screenshots/login.png" alt="Smiles Dental Hub login screen" width="380">](https://github.com/Genesis0826/dental-patient-record-system#login-preview) | [<img src="https://raw.githubusercontent.com/Genesis0826/mobasia/main/screenshots/mobasia.jpg" alt="iPhone catalog" width="380">](https://github.com/Genesis0826/mobasia#iphone-catalog) |
 
 ## Technical Skills
 
