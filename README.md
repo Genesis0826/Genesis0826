@@ -33,15 +33,15 @@ I’m a fourth-year Information Systems student majoring in Business Analytics. 
 
 All six projects were built in teams. The contributions below are mine.
 
-### 01 · MedShield Business Analytics
+### 01 · [MedShield Business Analytics](https://github.com/Genesis0826/medshield-showcase)
 
-**Frontend Developer · Analytics Dashboard** · Capstone · Private
+**Full-Stack Developer** · Group Capstone Project
 
-Our team built a decision support system for pharmaceutical sales and inventory planning. I redesigned the manager dashboard, added product filters and monthly sales trends, and improved how charts show seasonal patterns. I also worked on tools that let managers see how changing assumptions affects order quantities and reorder points.
+Our team built a decision support system for pharmaceutical sales and inventory planning. I worked on the TypeScript backend for sales diagnostics and restored the inventory planning API and its dashboard panel. I also redesigned the manager overview and added product filters and monthly sales charts.
 
-Next.js · TypeScript · Dashboard design
+Next.js · TypeScript · REST APIs · Playwright
 
-[MedShield repository](https://github.com/Genesis0826/Medshield) · Private · Access is limited to authorized collaborators.
+[Public project overview](https://github.com/Genesis0826/medshield-showcase) · [Private source code](https://github.com/Genesis0826/Medshield) (authorized collaborators only)
 
 ---
 
