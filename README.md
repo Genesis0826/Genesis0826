@@ -31,7 +31,7 @@ I’m a fourth-year Information Systems student majoring in Business Analytics. 
 
 ## Featured projects
 
-All six projects were built in teams. The contributions below are mine.
+All eight projects were built in teams. The contributions below are mine.
 
 ### 01 · [MedShield Business Analytics](https://github.com/Genesis0826/medshield-showcase)
 
@@ -45,7 +45,21 @@ Next.js · TypeScript · REST APIs · Playwright
 
 ---
 
-### 02 · [Mariomon (Boo Bash Arena)](https://github.com/Genesis0826/mariomon)
+### 02 · [SilidSmart.ph](https://github.com/Genesis0826/silidsmart)
+
+**Project Lead & Full-Stack Developer** · Technopreneurship · November 2026
+
+I led a seven-person team building a rental management prototype for small landlords and renters in the Philippines. I coordinated priorities across frontend, backend, operations, and data protection, and helped plan how we would validate the business model.
+
+I built rental maps for UST and Quezon City, worked on utility tracking and tenant billing APIs, and added a sandbox checkout flow. The prototype does not collect real payments.
+
+React · TypeScript · Node.js · SQLite · Leaflet
+
+[Explore SilidSmart](https://github.com/Genesis0826/silidsmart)
+
+---
+
+### 03 · [Mariomon (Boo Bash Arena)](https://github.com/Genesis0826/mariomon-showcase)
 
 **Full-Stack Developer · Gameplay and Analytics** · October 2026
 
@@ -55,17 +69,27 @@ I built the authenticated multiplayer lobby and player readiness system, impleme
 
 TypeScript · Supabase · Multiplayer gameplay
 
-| [Gameplay](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-24-seeded-world-2.png) | [Event dashboard](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-26-dashboard-overview.jpg) |
-| --- | --- |
-| ![Block Hunt gameplay](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-24-seeded-world-2.png) | ![Event dashboard](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-26-dashboard-overview.jpg) |
-
-[Explore the team project](https://github.com/Genesis0826/mariomon)
+[Public project overview](https://github.com/Genesis0826/mariomon-showcase) · [Private source code](https://github.com/Genesis0826/mariomon) (authorized collaborators only)
 
 ---
 
 ## More team projects
 
-### 03 · [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)
+### 04 · [EDSA Carousel · TikTok Analytics](https://github.com/adscotton/ele5ba_tiktokanalytics)
+
+**Analytics & Dashboard Contributor** · Group Project
+
+Our team studied public TikTok conversations about the EDSA Carousel. I updated the React dashboard, the screened sample, and the validation results in the study workbook.
+
+The dashboard compares travel and cost discussions and shows how replies connect participants. One thread accounts for much of the activity, so the findings describe this sample and cannot represent all commuters.
+
+React · JavaScript · Data validation · Network analysis
+
+[Explore the team repository](https://github.com/adscotton/ele5ba_tiktokanalytics)
+
+---
+
+### 05 · [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)
 
 **Full-Stack Developer, Backend Focus** · January–May 2026
 
@@ -81,7 +105,7 @@ NestJS · Next.js · Supabase
 
 ---
 
-### 04 · [Smiles Dental Hub](https://github.com/Genesis0826/dental-patient-record-system)
+### 06 · [Smiles Dental Hub](https://github.com/Genesis0826/dental-patient-record-system)
 
 **Systems Analyst** · September 2025–May 2026
 
@@ -95,7 +119,7 @@ Requirements analysis · Process mapping · Data modeling
 
 ---
 
-### 05 · [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse)
+### 07 · [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse)
 
 **Data Cleaning Contributor** · December 2025
 
@@ -111,7 +135,7 @@ Python · pandas · Supabase
 
 ---
 
-### 06 · [MOBASIA](https://github.com/Genesis0826/mobasia)
+### 08 · [MOBASIA](https://github.com/Genesis0826/mobasia)
 
 **Frontend Developer** · April–May 2025
 
