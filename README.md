@@ -40,6 +40,14 @@ Science, Technology, Engineering, and Mathematics (STEM) · Graduated June 2023
 
 ## 🎓 Academic Projects
 
+### MedShield Business Analytics
+
+**Frontend Developer · Analytics Dashboard** · Group Capstone Project
+
+Our team built a decision support system for pharmaceutical sales and inventory planning. I redesigned the manager dashboard, added product filters and monthly sales trends, and improved how charts show seasonal patterns. I also worked on tools that let managers see how changing assumptions affects order quantities and reorder points.
+
+**Private repository** · Access is limited to authorized collaborators.
+
 ### [Mariomon (Boo Bash Arena)](https://github.com/Genesis0826/mariomon)
 
 **Full-Stack Developer | Gameplay & Analytics Dashboard** · October 2026
