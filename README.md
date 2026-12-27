@@ -1,13 +1,29 @@
 # Kerr Lawrence T. Atabelo
 
-**Business Analytics · Backend Development · Systems Analysis**<br>
+**Business Analysis · Data Analytics · Process Automation**<br>
 University of Santo Tomas · College of Information and Computing Sciences
 
 ![Open to internships](profile/internships.svg)
 
-I’m a fourth-year Information Systems student majoring in Business Analytics. I’m seeking an internship in **data analytics or systems development**.
+I am a fourth-year Information Systems student specializing in Business Analytics at the University of Santo Tomas. I enjoy analyzing data, understanding business processes, and developing practical solutions to real-world problems.
 
-[Featured Projects](#featured-projects) · [Analytics & Engineering](#analytics--engineering-projects) · [Technical Skills](#technical-skills) · [Education](#education-and-certifications)
+I am seeking a **600-hour internship** where I can gain hands-on experience in business analysis, data analytics, and process automation while learning from industry professionals. My career goal is to become an analyst who bridges business needs and technology.
+
+[Technical Stack](#technical-stack) · [Featured Projects](#featured-projects) · [Analytics & Engineering](#analytics--engineering-projects) · [Education](#education-and-certifications)
+
+## Technical Stack
+
+**Data and reporting**<br>
+![Python](profile/python.svg) ![pandas](profile/pandas.svg) ![SQL](profile/sql.svg) ![MySQL](profile/mysql.svg) ![BigQuery](profile/bigquery.svg) ![KNIME](profile/knime.svg) ![Tableau](profile/tableau.svg)
+
+**Backend and databases**<br>
+![TypeScript](profile/typescript.svg) ![Node.js](profile/nodejs.svg) ![NestJS](profile/nestjs.svg) ![Supabase](profile/supabase.svg) ![REST APIs](profile/restapis.svg)
+
+**Frontend and collaboration**<br>
+![JavaScript](profile/javascript.svg) ![React](profile/react.svg) ![Next.js](profile/nextjs.svg) ![CSS](profile/css.svg) ![React Bootstrap](profile/reactbootstrap.svg) ![Git](profile/git.svg) ![GitHub](profile/github.svg)
+
+**Methods** · Requirements gathering, process mapping, entity–relationship diagrams, and ETL workflows<br>
+**Other tools** · React Router, Microsoft Office, Google Workspace, and Canva
 
 ## Featured Projects
 
@@ -74,20 +90,6 @@ A 3v3 arcade game where players collect coins, draft teams, and compete in turn-
 | Boo Bash Arena · Home Screen |
 | :---: |
 | [<img src="screenshots/boo.jpg" alt="Boo Bash Arena home screen with play and dashboard options" width="850">](screenshots/boo.jpg) |
-
-## Technical Skills
-
-**Data and reporting**<br>
-![Python](profile/python.svg) ![pandas](profile/pandas.svg) ![SQL](profile/sql.svg) ![MySQL](profile/mysql.svg) ![BigQuery](profile/bigquery.svg) ![KNIME](profile/knime.svg) ![Tableau](profile/tableau.svg)
-
-**Backend and databases**<br>
-![TypeScript](profile/typescript.svg) ![Node.js](profile/nodejs.svg) ![NestJS](profile/nestjs.svg) ![Supabase](profile/supabase.svg) ![REST APIs](profile/restapis.svg)
-
-**Frontend and collaboration**<br>
-![JavaScript](profile/javascript.svg) ![React](profile/react.svg) ![Next.js](profile/nextjs.svg) ![CSS](profile/css.svg) ![React Bootstrap](profile/reactbootstrap.svg) ![Git](profile/git.svg) ![GitHub](profile/github.svg)
-
-**Methods** · Requirements gathering, process mapping, entity–relationship diagrams, and ETL workflows<br>
-**Other tools** · React Router, Microsoft Office, Google Workspace, and Canva
 
 ## Education and Certifications
 
