@@ -40,6 +40,13 @@ Science, Technology, Engineering, and Mathematics (STEM) · Graduated June 2023
 
 ## 🎓 Academic Projects
 
+### [Mariomon (Boo Bash Arena)](https://github.com/Genesis0826/mariomon-source)
+
+In this 3v3 arcade game, both players choose their moves at the same time. A live dashboard tracks the match as each turn resolves.
+
+- A logistic regression model estimates each team's chance of winning.
+- Monte Carlo simulations compare possible team lineups and recommend draft picks.
+
 ### [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)
 
 **Full-stack developer, backend focus** · January–May 2026
