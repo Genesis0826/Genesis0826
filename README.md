@@ -42,8 +42,6 @@ A 3v3 arcade game where players collect coins, draft teams, and compete in turn-
 
 `TypeScript` `Supabase` `CSV reporting`
 
-[<img src="screenshots/boo.jpg" alt="Boo Bash Arena home screen with play and dashboard options" width="620">](screenshots/boo.jpg)
-
 [Project overview](https://github.com/Genesis0826/mariomon-showcase) · [Private source](https://github.com/Genesis0826/mariomon)
 
 ## Analytics & Engineering Projects
@@ -72,6 +70,10 @@ A 3v3 arcade game where players collect coins, draft teams, and compete in turn-
 | [<img src="https://raw.githubusercontent.com/Genesis0826/blues-clues-hris/main/screenshots/hris.jpg" alt="Staff portal sign-in" width="270">](https://github.com/Genesis0826/blues-clues-hris#staff-portal-sign-in) | [<img src="https://raw.githubusercontent.com/Genesis0826/dental-patient-record-system/main/screenshots/login.png" alt="Smiles Dental Hub login screen" width="270">](https://github.com/Genesis0826/dental-patient-record-system#login-preview) | [<img src="https://raw.githubusercontent.com/Genesis0826/mobasia/main/screenshots/mobasia.jpg" alt="iPhone catalog" width="270">](https://github.com/Genesis0826/mobasia#iphone-catalog) |
 
 <sub>SilidSmart shows demo listings. Map © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).</sub>
+
+| Boo Bash Arena · Home Screen |
+| :---: |
+| [<img src="screenshots/boo.jpg" alt="Boo Bash Arena home screen with play and dashboard options" width="850">](screenshots/boo.jpg) |
 
 ## Technical Skills
 
