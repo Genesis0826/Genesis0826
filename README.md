@@ -40,17 +40,17 @@ Science, Technology, Engineering, and Mathematics (STEM) · Graduated June 2023
 
 ## 🎓 Academic Projects
 
-### [Mariomon (Boo Bash Arena)](https://github.com/Genesis0826/mariomon-source)
+### [Mariomon (Boo Bash Arena)](https://github.com/Genesis0826/mariomon)
 
 **Full-stack developer** · October 2026
 
 I built the multiplayer lobby, randomized five-level runs, and redesigned the event dashboard for our 3v3 arcade game. I also added Supabase attendance tracking and CSV exports for organizers.
 
-| [Gameplay](https://raw.githubusercontent.com/Genesis0826/mariomon-source/e6b8afac8e02cc33a673cf322bbac585bb6fafc2/docs/evidence/2026-10-24-seeded-world-2.png) | [Event dashboard](https://raw.githubusercontent.com/Genesis0826/mariomon-source/e6b8afac8e02cc33a673cf322bbac585bb6fafc2/docs/evidence/2026-10-26-dashboard-overview.jpg) |
+| [Gameplay](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-24-seeded-world-2.png) | [Event dashboard](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-26-dashboard-overview.jpg) |
 | --- | --- |
-| ![Block Hunt gameplay](https://raw.githubusercontent.com/Genesis0826/mariomon-source/e6b8afac8e02cc33a673cf322bbac585bb6fafc2/docs/evidence/2026-10-24-seeded-world-2.png) | ![Event dashboard](https://raw.githubusercontent.com/Genesis0826/mariomon-source/e6b8afac8e02cc33a673cf322bbac585bb6fafc2/docs/evidence/2026-10-26-dashboard-overview.jpg) |
+| ![Block Hunt gameplay](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-24-seeded-world-2.png) | ![Event dashboard](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-26-dashboard-overview.jpg) |
 
-[Explore my implementation](https://github.com/Genesis0826/mariomon-source/tree/dashboardfix)
+[Explore my implementation](https://github.com/Genesis0826/mariomon/tree/main)
 
 ### [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)
 
