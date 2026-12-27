@@ -3,19 +3,71 @@
 **Business Analytics · Backend Development · Systems Analysis**<br>
 University of Santo Tomas · College of Information and Computing Sciences
 
-![Open to internships](profile/internships.svg) [![Featured projects](profile/work.svg)](#featured-projects) [![Technical skills](profile/skills.svg)](#technical-skills) [![Education](profile/study.svg)](#education-and-certifications)
+![Open to internships](profile/internships.svg)
 
-I’m a fourth-year Information Systems student majoring in Business Analytics. I’m looking for an internship in **data analytics or systems development**. My recent work ranges from helping managers spot changes in product demand to connecting employee workflows to backend services.
+I’m a fourth-year Information Systems student majoring in Business Analytics. I’m seeking an internship in **data analytics or systems development**. I work on the APIs, dashboards, and data preparation behind tools for inventory planning, rental management, and event operations.
 
-<table>
-<tr>
-<td width="33%" valign="top"><strong>Data analytics</strong><br><br>I cleaned passenger records for a warehouse and built charts that show how sales change by month.</td>
-<td width="34%" valign="top"><strong>Backend development</strong><br><br>I connected HR screens to APIs and saved attendance records for multiplayer events.</td>
-<td width="33%" valign="top"><strong>Systems analysis</strong><br><br>I mapped how clinic staff register patients, retrieve records, and manage access.</td>
-</tr>
-</table>
+[Featured Projects](#featured-projects) · [Analytics & Engineering](#analytics--engineering-projects) · [Technical Skills](#technical-skills) · [Education](#education-and-certifications)
 
-## Technical skills
+## Featured Projects
+
+All eight projects were team efforts. Here’s what I contributed.
+
+### [MedShield Business Analytics](https://github.com/Genesis0826/medshield-showcase)
+**Full-Stack Developer** · Capstone
+
+I worked on the TypeScript backend for sales diagnostics and restored the inventory planning API and its dashboard panel. I redesigned the manager overview so users could filter by product and compare monthly sales trends.
+
+`Next.js` `TypeScript` `REST APIs` `Playwright`
+
+[Project overview](https://github.com/Genesis0826/medshield-showcase) · [Private source](https://github.com/Genesis0826/Medshield)
+
+---
+
+### [SilidSmart.ph](https://github.com/Genesis0826/silidsmart)
+**Project Lead & Full-Stack Developer** · Technopreneurship · November 2026
+
+I led a seven-person team building a rental management prototype for small landlords and renters. I coordinated development, operations, and data protection priorities. I also built rental maps for UST and Quezon City, worked on utility tracking and billing APIs, and added sandbox checkout.
+
+`React` `TypeScript` `Node.js` `SQLite` `Leaflet`
+
+[Project repository](https://github.com/Genesis0826/silidsmart)
+
+---
+
+### [Mariomon · Boo Bash Arena](https://github.com/Genesis0826/mariomon-showcase)
+**Full-Stack Developer** · Gameplay and Analytics · October 2026
+
+I built the multiplayer lobby and readiness checks for our four-person team’s arcade game. I randomized five-level runs across 25 stages and redesigned the dashboard so organizers could monitor matches, track attendance, and export event records.
+
+`TypeScript` `Supabase` `CSV reporting`
+
+[Project overview](https://github.com/Genesis0826/mariomon-showcase) · [Private source](https://github.com/Genesis0826/mariomon)
+
+## Analytics & Engineering Projects
+
+### Data Analytics
+
+| Project and role | My contribution |
+| --- | --- |
+| [EDSA Carousel · TikTok Analytics](https://github.com/adscotton/ele5ba_tiktokanalytics)<br>**Analytics & Dashboard Contributor** | I updated the React dashboard, screened sample, and workbook validation results for a study of commuter conversations. One thread dominated the sample, limiting how broadly we could interpret the findings. |
+| [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse)<br>**Data Cleaning Contributor** · Dec 2025 | I used AI-assisted Python and pandas scripts to standardize passenger records and separate duplicates for review before loading data into Supabase.<br>[Cleaning script](https://github.com/Genesis0826/airline-data-warehouse/blob/main/Passenger/passenger_clean_backup.py) · [ETL source](https://github.com/Genesis0826/airline-data-warehouse/blob/main/server.py) |
+
+### Software Engineering & Systems Analysis
+
+| Project and role | My contribution |
+| --- | --- |
+| [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)<br>**Full-Stack Developer** · Jan–May 2026 | I connected NestJS services to Next.js screens for login, onboarding, and offboarding. I updated Supabase fields and fixed a missing control that blocked an employee action. |
+| [Smiles Dental Hub](https://github.com/Genesis0826/dental-patient-record-system)<br>**Systems Analyst** · Sep 2025–May 2026 | I mapped patient registration and record retrieval with clinic staff, clarified access requirements, and contributed to process and entity–relationship diagrams.<br>[Team repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord) |
+| [MOBASIA](https://github.com/Genesis0826/mobasia)<br>**Frontend Developer** · Apr–May 2025 | I worked on the React catalog, product pages, cart, and simulated checkout. Shoppers can check out selected items while keeping the rest in their cart.<br>[Frontend source](https://github.com/Genesis0826/mobasia/tree/main/src) |
+
+### Interface Previews
+
+| Airline Data Warehouse | Blues Clues HRIS | MOBASIA |
+| :---: | :---: | :---: |
+| [<img src="https://raw.githubusercontent.com/Genesis0826/airline-data-warehouse/main/screenshots/air.jpg" alt="Passenger CSV import" width="245">](https://github.com/Genesis0826/airline-data-warehouse#passenger-csv-import) | [<img src="https://raw.githubusercontent.com/Genesis0826/blues-clues-hris/main/screenshots/hris.jpg" alt="Staff portal sign-in" width="245">](https://github.com/Genesis0826/blues-clues-hris#staff-portal-sign-in) | [<img src="https://raw.githubusercontent.com/Genesis0826/mobasia/main/screenshots/mobasia.jpg" alt="iPhone catalog" width="245">](https://github.com/Genesis0826/mobasia#iphone-catalog) |
+
+## Technical Skills
 
 **Data and reporting**<br>
 ![Python](profile/python.svg) ![pandas](profile/pandas.svg) ![SQL](profile/sql.svg) ![MySQL](profile/mysql.svg) ![BigQuery](profile/bigquery.svg) ![KNIME](profile/knime.svg) ![Tableau](profile/tableau.svg)
@@ -29,129 +81,7 @@ I’m a fourth-year Information Systems student majoring in Business Analytics. 
 **Methods** · Requirements gathering, process mapping, entity–relationship diagrams, and ETL workflows<br>
 **Other tools** · React Router, Microsoft Office, Google Workspace, and Canva
 
-## Featured projects
-
-All eight projects were built in teams. The contributions below are mine.
-
-### 01 · [MedShield Business Analytics](https://github.com/Genesis0826/medshield-showcase)
-
-**Full-Stack Developer** · Group Capstone Project
-
-Our team built a decision support system for pharmaceutical sales and inventory planning. I worked on the TypeScript backend for sales diagnostics and restored the inventory planning API and its dashboard panel. I also redesigned the manager overview and added product filters and monthly sales charts.
-
-Next.js · TypeScript · REST APIs · Playwright
-
-[Public project overview](https://github.com/Genesis0826/medshield-showcase) · [Private source code](https://github.com/Genesis0826/Medshield) (authorized collaborators only)
-
----
-
-### 02 · [SilidSmart.ph](https://github.com/Genesis0826/silidsmart)
-
-**Project Lead & Full-Stack Developer** · Technopreneurship · November 2026
-
-I led a seven-person team building a rental management prototype for small landlords and renters in the Philippines. I coordinated priorities across frontend, backend, operations, and data protection, and helped plan how we would validate the business model.
-
-I built rental maps for UST and Quezon City, worked on utility tracking and tenant billing APIs, and added a sandbox checkout flow. The prototype does not collect real payments.
-
-React · TypeScript · Node.js · SQLite · Leaflet
-
-[Explore SilidSmart](https://github.com/Genesis0826/silidsmart)
-
----
-
-### 03 · [Mariomon (Boo Bash Arena)](https://github.com/Genesis0826/mariomon-showcase)
-
-**Full-Stack Developer · Gameplay and Analytics** · October 2026
-
-Our four-person team built a 3v3 arcade game for Pokémon Day III Halloween Arcades in our Analytics Application course.
-
-I built the authenticated multiplayer lobby and player readiness system, implemented 25 stages with randomized five-level runs, and redesigned the live event dashboard. I also improved match history retrieval and added Supabase attendance tracking and CSV exports for organizers.
-
-TypeScript · Supabase · Multiplayer gameplay
-
-[Public project overview](https://github.com/Genesis0826/mariomon-showcase) · [Private source code](https://github.com/Genesis0826/mariomon) (authorized collaborators only)
-
----
-
-## More team projects
-
-### 04 · [EDSA Carousel · TikTok Analytics](https://github.com/adscotton/ele5ba_tiktokanalytics)
-
-**Analytics & Dashboard Contributor** · Group Project
-
-Our team studied public TikTok conversations about the EDSA Carousel. I updated the React dashboard, the screened sample, and the validation results in the study workbook.
-
-The dashboard compares travel and cost discussions and shows how replies connect participants. One thread accounts for much of the activity, so the findings describe this sample and cannot represent all commuters.
-
-React · JavaScript · Data validation · Network analysis
-
-[Explore the team repository](https://github.com/adscotton/ele5ba_tiktokanalytics)
-
----
-
-### 05 · [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)
-
-**Full-Stack Developer, Backend Focus** · January–May 2026
-
-Our team built an HR system for recruitment, onboarding, employee records, and timekeeping.
-
-I worked on login, onboarding, and offboarding. I connected NestJS services to Next.js screens and updated Supabase fields. During integration, I fixed a missing button that kept employees from using an existing backend action.
-
-NestJS · Next.js · Supabase
-
-[<img src="https://raw.githubusercontent.com/Genesis0826/blues-clues-hris/main/screenshots/hris.jpg" alt="Staff portal sign-in" width="620">](https://github.com/Genesis0826/blues-clues-hris#staff-portal-sign-in)
-
-[Explore the team project](https://github.com/Genesis0826/blues-clues-hris)
-
----
-
-### 06 · [Smiles Dental Hub](https://github.com/Genesis0826/dental-patient-record-system)
-
-**Systems Analyst** · September 2025–May 2026
-
-Our Software Engineering II team designed a clinic system that connects patient registration, queue management, and clinical records.
-
-I joined client discussions and mapped how staff register patients and retrieve records. I helped clarify staff access requirements and contributed to process and entity–relationship diagrams.
-
-Requirements analysis · Process mapping · Data modeling
-
-[Explore the team project](https://github.com/Genesis0826/dental-patient-record-system) · [Original team repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
-
----
-
-### 07 · [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse)
-
-**Data Cleaning Contributor** · December 2025
-
-Our team brought airline, airport, flight, and passenger records together in a Supabase data warehouse.
-
-I used AI-assisted Python and pandas scripts to standardize passenger names and loyalty tiers, normalize email addresses, and handle missing values. I separated duplicate or corrupted rows into CSVs for review before loading the clean data.
-
-Python · pandas · Supabase
-
-[<img src="https://raw.githubusercontent.com/Genesis0826/airline-data-warehouse/main/screenshots/air.jpg" alt="Passenger CSV import" width="620">](https://github.com/Genesis0826/airline-data-warehouse#passenger-csv-import)
-
-[Explore the team project](https://github.com/Genesis0826/airline-data-warehouse) · [Passenger cleaning script](https://github.com/Genesis0826/airline-data-warehouse/blob/main/Passenger/passenger_clean_backup.py) · [ETL source](https://github.com/Genesis0826/airline-data-warehouse/blob/main/server.py)
-
----
-
-### 08 · [MOBASIA](https://github.com/Genesis0826/mobasia)
-
-**Frontend Developer** · April–May 2025
-
-Our team built a smartphone storefront prototype with React, JavaScript, React Bootstrap, and React Router.
-
-I worked on catalog browsing, product details, the cart, and simulated checkout. Shoppers can select individual items for checkout and leave the rest in their cart.
-
-React · JavaScript · React Bootstrap · React Router
-
-[<img src="https://raw.githubusercontent.com/Genesis0826/mobasia/main/screenshots/mobasia.jpg" alt="iPhone catalog" width="620">](https://github.com/Genesis0826/mobasia#iphone-catalog)
-
-[Explore the team project](https://github.com/Genesis0826/mobasia) · [Source code](https://github.com/Genesis0826/mobasia/tree/main/src)
-
----
-
-## Education and certifications
+## Education and Certifications
 
 **University of Santo Tomas** · College of Information and Computing Sciences<br>
 BS Information Systems, major in Business Analytics · Expected June 2027<br>
