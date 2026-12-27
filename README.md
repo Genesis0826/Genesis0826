@@ -42,15 +42,17 @@ Science, Technology, Engineering, and Mathematics (STEM) · Graduated June 2023
 
 ### [Mariomon (Boo Bash Arena)](https://github.com/Genesis0826/mariomon)
 
-**Full-stack developer** · October 2026
+**Full-Stack Developer | Gameplay & Analytics Dashboard** · October 2026
 
-I built the multiplayer lobby, randomized five-level runs, and redesigned the event dashboard for our 3v3 arcade game. I also added Supabase attendance tracking and CSV exports for organizers.
+Our four-member team built Mariomon for Pokémon Day III Halloween Arcades as a group project for our Analytics Application course.
+
+I built the authenticated multiplayer lobby and player readiness system, implemented 25 stages with randomized five-level runs, and redesigned the live event dashboard. I also improved match history retrieval and added Supabase attendance tracking and CSV exports for organizers.
 
 | [Gameplay](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-24-seeded-world-2.png) | [Event dashboard](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-26-dashboard-overview.jpg) |
 | --- | --- |
 | ![Block Hunt gameplay](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-24-seeded-world-2.png) | ![Event dashboard](https://raw.githubusercontent.com/Genesis0826/mariomon/main/docs/evidence/2026-10-26-dashboard-overview.jpg) |
 
-[Explore my implementation](https://github.com/Genesis0826/mariomon/tree/main)
+[Explore the team project](https://github.com/Genesis0826/mariomon)
 
 ### [Blues Clues HRIS](https://github.com/Genesis0826/blues-clues-hris)
 
