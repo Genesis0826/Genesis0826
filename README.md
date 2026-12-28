@@ -72,6 +72,13 @@ A 3v3 arcade game where players collect coins, draft teams, and compete in turn-
 | [EDSA Carousel · TikTok Analytics](https://github.com/adscotton/ele5ba_tiktokanalytics)<br>**Role** · Analytics & Dashboard Contributor | An interactive dashboard exploring public TikTok conversations about the EDSA Carousel. It compares travel and fare discussions and maps reply networks within a fixed sample. |
 | [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse)<br>**Role** · Data Cleaning Contributor · Dec 2025 | A Supabase data warehouse that combines airline, airport, flight, and passenger records. Its Python pipeline standardizes incoming data and flags duplicates for review.<br>[Cleaning script](https://github.com/Genesis0826/airline-data-warehouse/blob/main/Passenger/passenger_clean_backup.py) · [ETL source](https://github.com/Genesis0826/airline-data-warehouse/blob/main/server.py) |
 
+### Networking & IT Infrastructure
+
+| Project | Description |
+| --- | --- |
+| [Enterprise Network Architecture](https://github.com/Genesis0826/enterprise-network-architecture)<br>**Tools** · Cisco Packet Tracer, OSPF | Traces a cashier's web request from a retail branch to headquarters. Includes the original topology, an addressing plan and example router configurations. |
+| [Cisco Networking Labs](https://github.com/Genesis0826/cisco-networking-labs)<br>**Tools** · Cisco Packet Tracer, Cisco IOS | Five hands-on exercises cover switching, DNS and HTTP, router configuration, campus VLANs and a comparison of RIP and OSPF. |
+
 ### Software Engineering & Systems Analysis
 
 | Project | Description |
