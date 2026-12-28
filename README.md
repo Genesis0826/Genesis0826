@@ -66,6 +66,9 @@ A 3v3 arcade game where players collect coins, draft teams, and compete in turn-
 
 | Project | Description |
 | --- | --- |
+| [NOVA Retail Profitability](https://github.com/Genesis0826/nova-retail-profitability-analysis)<br>**Tools** · KNIME, Python, pandas | Examines why July net sales grew 2.3% while gross profit fell 6.4%. The analysis breaks down changes in sales volume, discounts and product costs. |
+| [Supermarket Sales Analysis](https://github.com/Genesis0826/supermarket-sales-analysis-r)<br>**Tools** · R, ggplot2, dplyr | Uses eight charts to explore 1,000 transactions across three branches. The busiest hour began at 7 PM, and e-wallet payments edged out cash by just one transaction. |
+| [SQL HR Analytics](https://github.com/Genesis0826/sql-hr-analytics)<br>**Tools** · PostgreSQL | Models salary adjustments for a fictional six-person team. A stored function compares pay with department averages, and a separate query summarizes payroll by manager. |
 | [EDSA Carousel · TikTok Analytics](https://github.com/adscotton/ele5ba_tiktokanalytics)<br>**Role** · Analytics & Dashboard Contributor | An interactive dashboard exploring public TikTok conversations about the EDSA Carousel. It compares travel and fare discussions and maps reply networks within a fixed sample. |
 | [Airline Data Warehouse](https://github.com/Genesis0826/airline-data-warehouse)<br>**Role** · Data Cleaning Contributor · Dec 2025 | A Supabase data warehouse that combines airline, airport, flight, and passenger records. Its Python pipeline standardizes incoming data and flags duplicates for review.<br>[Cleaning script](https://github.com/Genesis0826/airline-data-warehouse/blob/main/Passenger/passenger_clean_backup.py) · [ETL source](https://github.com/Genesis0826/airline-data-warehouse/blob/main/server.py) |
 
